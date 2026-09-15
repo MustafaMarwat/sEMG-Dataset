@@ -107,6 +107,15 @@ If you use MUSED-I in a publication, project, thesis, or other research output, 
 }
 ```
 
+## Research Using MUSED-I
+
+MUSED-I has been referenced and used in subsequent research. Verified examples include:
+
+- **Liu, W., Wu, H., Feng, S.-F., & Luo, C.-L. (2026).** “Integrating contrastive cross-modal attention and stacked GRU for hand function rehabilitation robot control.” *PLOS ONE*, 21(3), e0342802. The study uses MUSED-I as the stroke-patient sEMG dataset for model evaluation. [https://doi.org/10.1371/journal.pone.0342802](https://doi.org/10.1371/journal.pone.0342802)
+- **Rashid, A. S. D. (2026).** *The Role of Visual Inspection in SEMG Input Data Validation*, University of New Brunswick. The work includes MUSED-I in its review of publicly available sEMG datasets.
+
+If you use MUSED-I in your research, please consider opening an issue or contacting the repository maintainer so the resulting publication can be added here.
+
 ## Potential Applications
 
 MUSED-I can support research in areas including:
