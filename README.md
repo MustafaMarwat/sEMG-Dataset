@@ -1,53 +1,137 @@
 # MUSED-I: Multi-Gesture Surface Electromyography (sEMG) Dataset for Stroke Rehabilitation
 
-Welcome to the MUSED-I dataset repository, a valuable resource for research and development in the field of Rehabilitation Engineering. This dataset was generated as part of the "REHABOTICS" project, aiming to provide interactive, cost-effective, and patient-directed rehabilitation to stroke patients through the use of Machine Learning and Robotics.
+[![DOI](https://img.shields.io/badge/DOI-10.21227%2F04zq--yz45-blue)](https://doi.org/10.21227/04zq-yz45)
 
-## Dataset Description
+**MUSED-I** is a public surface electromyography (sEMG) dataset developed for research in **stroke rehabilitation, hand-gesture recognition, machine learning, signal processing, and rehabilitation robotics**. The dataset was generated as part of the **REHABOTICS** project, which aims to support interactive, cost-effective, and patient-directed rehabilitation using machine learning and robotics.
 
-- **Title:** MUSED-I: Multi-Gesture Surface Electromyography (sEMG) Dataset for Stroke Rehabilitation
-- **Abstract:** This dataset comprises raw surface electromyography (sEMG) signals recorded under the supervision of trained physiotherapists and doctors at Mayo Hospital Lahore and the National University of Sciences & Technology. The dataset includes six hand gestures: wrist flexion, wrist extension, hand close, wrist radial deviation, wrist ulnar deviation, and rest.
+The recordings were collected under the supervision of trained physiotherapists and doctors at **Mayo Hospital Lahore** and the **National University of Sciences & Technology (NUST), Pakistan**.
 
-## Data Collection
+## Dataset at a Glance
 
-- **Ethical Approval:** Data collection was carried out following the World Medical Association's Standard Operating Procedure and Declaration of Helsinki, with approval from the Research Ethical Committee of the National University of Science and Technology (approval no: M-20221206).
-- **Participants:** Ten healthy subjects (with no prior history of upper limb pathology) and two upper limb stroke patients participated in the study.
+| Item | Description |
+|---|---|
+| **Signal modality** | Surface electromyography (sEMG) |
+| **Acquisition device** | Myo Armband |
+| **Participants** | 10 healthy subjects and 2 upper-limb stroke patients |
+| **Gestures** | 6 hand/wrist gestures |
+| **Recording duration** | 5 seconds per gesture |
+| **Repetitions** | 5 repetitions per gesture in each session |
+| **Sessions** | 3 sessions per working day |
+| **Data format** | CSV |
+| **DOI** | [10.21227/04zq-yz45](https://doi.org/10.21227/04zq-yz45) |
+
+## Gestures
+
+The dataset contains recordings for the following six classes:
+
+1. Wrist flexion
+2. Wrist extension
+3. Hand close
+4. Wrist radial deviation
+5. Wrist ulnar deviation
+6. Rest
+
+## Data Collection Protocol
+
+Data collection followed a structured protocol designed for rehabilitation-oriented sEMG research:
+
+- Three recording sessions were conducted on each working day.
+- Each session contained **5 repetitions of 6 gestures**.
+- Each gesture was recorded for **5 seconds**.
+- A **10-minute rest period** was provided between consecutive sessions to reduce muscle fatigue.
+- Healthy participants had no prior history of upper-limb pathology.
+- Stroke-patient recordings were collected under clinical supervision.
+
+## Ethical Approval
+
+The study was conducted in accordance with the **Declaration of Helsinki** and the applicable World Medical Association procedures. Ethical approval was granted by the **Research Ethical Committee of the National University of Sciences & Technology (NUST)** under approval number **M-20221206**.
 
 ## Dataset Structure
 
-The dataset is organized into two main folders:
+The dataset is organized into two main groups:
 
-1. **Healthy Subjects Data:**
-   - Contains three .csv files under the names: `3_DOF`, `4_DOF`, and `6_DOF`, where DOF stands for the degree of freedom (number of gestures utilized for a given data recording setting).
+```text
+MUSED-I/
+├── Healthy Subjects Data/
+│   ├── 3_DOF.csv
+│   ├── 4_DOF.csv
+│   └── 6_DOF.csv
+│
+└── Stroke Patients Data/
+    ├── patient_1/
+    └── patient_2/
+```
 
-2. **Stroke Patients Data:**
-   - Contains subfolders for each stroke patient:
-     - `patient_1`: Data for the first stroke patient.
-     - `patient_2`: Data for the second stroke patient, who was only able to perform a subset of gestures.
+### Healthy Subjects Data
 
-## Data Recording Protocol
+The healthy-subject recordings are provided for different gesture configurations:
 
-- Three sessions of data collection were conducted on each working day, with each session consisting of 5 repetitions of 6 dissimilar hand gestures.
-- Data recording for each gesture lasted for 5 seconds.
-- A 10-minute break was provided between two consecutive sessions to prevent muscle fatigue.
+- `3_DOF`
+- `4_DOF`
+- `6_DOF`
 
-## Accessing the Dataset
+Here, **DOF** refers to the number of gestures used in the corresponding recording configuration.
 
-You can download the dataset from the following sources:
-- [IEEE Dataport](https://lnkd.in/dRp7wiRM)
-- [Kaggle](https://lnkd.in/d4ihvtSQ)
+### Stroke Patients Data
+
+The stroke-patient data are organized by participant:
+
+- `patient_1` — recordings from the first stroke patient
+- `patient_2` — recordings from the second stroke patient, who was able to perform a subset of the gestures
+
+## Access the Dataset
+
+The dataset is publicly available from the following sources:
+
+- **IEEE DataPort:** [https://doi.org/10.21227/04zq-yz45](https://doi.org/10.21227/04zq-yz45)
+- **Kaggle:** [MUSED-I: Surface Electromyography (sEMG) Dataset](https://www.kaggle.com/datasets/mustafamarwat/mused-i-semg-dataset-for-stroke-rehabilitation)
+
+The DOI link above is the recommended permanent link for referencing the dataset.
 
 ## Citation
 
-If you use this dataset in your research, please cite it as follows: [Muhammad Mustafa Khan , Muhammad Farhan, Ammar Shahzad, Hamza Suhaib Qarni, Asim Waris, Omer Gillani, August 5, 2023, "MUSED-I: "Multi-Gesture Surface Electromyography (sEMG) Dataset for Stroke Rehabilitation”", IEEE Dataport, doi: https://dx.doi.org/10.21227/04zq-yz45.]
+If you use MUSED-I in a publication, project, thesis, or other research output, please cite the IEEE DataPort dataset:
 
+> Muhammad Mustafa Khan, Muhammad Farhan, Ammar Shahzad, Hamza Suhaib Qarni, Asim Waris, and Omer Gillani, **“MUSED-I: Multi-Gesture Surface Electromyography (sEMG) Dataset for Stroke Rehabilitation,”** IEEE DataPort, 2023. doi: [10.21227/04zq-yz45](https://doi.org/10.21227/04zq-yz45).
+
+### BibTeX
+
+```bibtex
+@dataset{khan2023musedi,
+  author    = {Muhammad Mustafa Khan and Muhammad Farhan and Ammar Shahzad and Hamza Suhaib Qarni and Asim Waris and Omer Gillani},
+  title     = {MUSED-I: Multi-Gesture Surface Electromyography (sEMG) Dataset for Stroke Rehabilitation},
+  publisher = {IEEE DataPort},
+  year      = {2023},
+  doi       = {10.21227/04zq-yz45},
+  url       = {https://doi.org/10.21227/04zq-yz45}
+}
+```
+
+## Potential Applications
+
+MUSED-I can support research in areas including:
+
+- Stroke rehabilitation and rehabilitation engineering
+- sEMG signal processing
+- Hand-gesture and motor-intent recognition
+- Machine learning and deep learning
+- Human-machine interfaces
+- Rehabilitation robotics and assistive systems
+- Biomedical signal analysis
 
 ## Acknowledgments
-I extend my sincere thanks to my group members, Muhammad Farhan, Ammar Shahzad, and Hamza Suhaib Qarni, for their unwavering and resilient support in successfully accomplishing this impactful project.
+
+The authors acknowledge the contributions of the research team and the clinicians involved in the data-collection process. Special thanks are extended to **Muhammad Farhan, Ammar Shahzad, and Hamza Suhaib Qarni** for their contributions to the REHABOTICS project and the development of this dataset.
+
+## Authors
+
+- Muhammad Mustafa Khan
+- Muhammad Farhan
+- Ammar Shahzad
+- Hamza Suhaib Qarni
+- Asim Waris
+- Omer Gillani
 
 ## Keywords
-- Stroke Rehabilitation
-- sEMG
-- Biomedical Engineering
-- Signal Processing
-- Machine Learning
-- Robotics
+
+`Stroke Rehabilitation` · `sEMG` · `Electromyography` · `Biomedical Engineering` · `Signal Processing` · `Machine Learning` · `Hand Gesture Recognition` · `Rehabilitation Robotics`
