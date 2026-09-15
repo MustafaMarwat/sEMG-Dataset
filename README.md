@@ -2,9 +2,9 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.21227%2F04zq--yz45-blue)](https://ieee-dataport.org/documents/mused-i-multi-gesture-surface-electromyography-semg-dataset-stroke-rehabilitation)
 
-**MUSED-I** is a public surface electromyography (sEMG) dataset developed for research in **stroke rehabilitation, hand-gesture recognition, machine learning, signal processing, and rehabilitation robotics**. The dataset was generated as part of the **REHABOTICS** project, which aims to support interactive, cost-effective, and patient-directed rehabilitation using machine learning and robotics.
+**MUSED-I** is a publicly available multichannel surface electromyography (sEMG) dataset developed to support research in **stroke rehabilitation, upper-limb motor-intent recognition, biomedical signal processing, machine learning, and rehabilitation robotics**. The dataset contains sEMG recordings from **10 healthy participants and 2 individuals with upper-limb impairment following stroke**, acquired using the **Myo Armband** during six hand and wrist gesture classes.
 
-The recordings were collected under the supervision of trained physiotherapists and doctors at **Mayo Hospital Lahore** and the **National University of Sciences & Technology (NUST), Pakistan**.
+The dataset was developed within the **REHABOTICS** project and collected under clinical supervision at **Mayo Hospital Lahore** and the **National University of Sciences & Technology (NUST), Pakistan**. Its intended purpose is to provide a reproducible research resource for the development and evaluation of computational methods for gesture recognition and rehabilitation-oriented human–machine interfaces.
 
 ## Dataset at a Glance
 
@@ -44,7 +44,7 @@ Data collection followed a structured protocol designed for rehabilitation-orien
 
 ## Ethical Approval
 
-The study was conducted in accordance with the **Declaration of Helsinki** and the applicable World Medical Association procedures. Ethical approval was granted by the **Research Ethical Committee of the National University of Sciences & Technology (NUST)** under approval number **M-20221206**.
+The study was conducted in accordance with the **Declaration of Helsinki** and applicable World Medical Association principles. Ethical approval was granted by the **Research Ethical Committee of the National University of Sciences & Technology (NUST)** under approval number **M-20221206**.
 
 ## Dataset Structure
 
@@ -89,11 +89,11 @@ The dataset is publicly available from the following sources:
 
 **Canonical DOI:** `10.21227/04zq-yz45`
 
-> Note: the DOI remains the canonical scholarly identifier. If the DOI resolver temporarily redirects to an outdated IEEE DataPort route, use the direct IEEE DataPort or Kaggle links above for dataset access.
+> The DOI is the canonical scholarly identifier for MUSED-I. If the DOI resolver redirects to an outdated IEEE DataPort route, use the direct IEEE DataPort or Kaggle links above for dataset access.
 
 ## Citation
 
-If you use MUSED-I in a publication, project, thesis, or other research output, please cite the IEEE DataPort dataset:
+Researchers using MUSED-I in a publication, thesis, technical report, or other scholarly output are requested to cite the original IEEE DataPort dataset:
 
 > Muhammad Mustafa Khan, Muhammad Farhan, Ammar Shahzad, Hamza Suhaib Qarni, Asim Waris, and Omer Gillani, **“MUSED-I: Multi-Gesture Surface Electromyography (sEMG) Dataset for Stroke Rehabilitation,”** IEEE DataPort, 2023. doi: `10.21227/04zq-yz45`.
 
@@ -118,23 +118,23 @@ MUSED-I has been cited, referenced, and used in subsequent research. Verified ex
 - **Liu, W., Wu, H., Feng, S.-F., & Luo, C.-L. (2026).** “Integrating contrastive cross-modal attention and stacked GRU for hand function rehabilitation robot control.” *PLOS ONE*, 21(3), e0342802. The study uses MUSED-I as the stroke-patient sEMG dataset for model evaluation. [https://doi.org/10.1371/journal.pone.0342802](https://doi.org/10.1371/journal.pone.0342802)
 - **Rashid, A. S. D. (2026).** *The Role of Visual Inspection in SEMG Input Data Validation*, University of New Brunswick. The work includes MUSED-I in its review of publicly available sEMG datasets.
 
-If you use MUSED-I in your research, please consider opening an issue or contacting the repository maintainer so the resulting publication can be added here.
+Researchers who publish work using MUSED-I are welcome to contact the repository maintainer or open an issue so that the resulting publication can be documented in this section.
 
 ## Potential Applications
 
-MUSED-I can support research in areas including:
+MUSED-I is suitable for research in areas including:
 
 - Stroke rehabilitation and rehabilitation engineering
-- sEMG signal processing
+- sEMG signal processing and feature extraction
 - Hand-gesture and motor-intent recognition
-- Machine learning and deep learning
-- Human-machine interfaces
+- Machine learning and deep learning for biosignals
+- Human–machine interfaces
 - Rehabilitation robotics and assistive systems
 - Biomedical signal analysis
 
 ## Acknowledgments
 
-The authors acknowledge the contributions of the research team and the clinicians involved in the data-collection process. Special thanks are extended to **Muhammad Farhan, Ammar Shahzad, and Hamza Suhaib Qarni** for their contributions to the REHABOTICS project and the development of this dataset.
+The authors acknowledge the contributions of the research team, clinical collaborators, and participants involved in the data-collection process. Special acknowledgment is given to **Muhammad Farhan, Ammar Shahzad, and Hamza Suhaib Qarni** for their contributions to the REHABOTICS project and the development of this dataset.
 
 ## Authors
 
